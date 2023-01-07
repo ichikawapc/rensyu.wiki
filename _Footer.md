@@ -1,1 +1,1 @@
-Powered by [市川プログラミングサークル](https://ichikawa-programming-circle.github.io/website/) 2022-2023
+Created by [市川プログラミングサークル](https://ichikawa-programming-circle.github.io/website/) 2022-2023
