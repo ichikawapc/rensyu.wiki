@@ -1,0 +1,1 @@
+ようこそ rensyu wiki へ!
