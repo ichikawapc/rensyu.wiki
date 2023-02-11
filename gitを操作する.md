@@ -10,11 +10,13 @@ gitを自分のPC上で操作するソフトはいろいろありますが、今
 <img width=512 alt="sourcetree0" src="images/sourcetree0.png">
 <br/>
 <br/>
+
 Mercurialは今回必要ないのでチェックを外して次に進みます。
 
 <img width=512 alt="sourcetree1" src="images/sourcetree1.png">
 <br/>
 <br/>
+
 githubアカウントのユーザネームとemailアドレスを入力して次に進みます。
 もし、自分が使っているemailアドレスを公開したくない場合は、noreplyメールアドレスを入力します。noreplyメールアドレスは以下の手順で確認できます。
 
@@ -23,6 +25,7 @@ github上で右上のユーザアイコンをクリック > Settingsをクリッ
 <img width=512 alt="sourcetree2" src="images/sourcetree2.png">
 <br/>
 <br/>
+
 SSHキーの読み込みは「いいえ」を選び、インストール完了です。
 
 <img width=256 alt="sourcetree3" src="images/sourcetree3.png">
@@ -38,6 +41,7 @@ githubのレポジトリにあるファイルを自分のPCに取り込みます
 <img width=512 alt="clone0" src="images/clone0.png">
 <br/>
 <br/>
+
 次にSourcetreeを起動してCloneのウインドウを開きます。
 各欄に以下の情報を入力し、クローンボタンを押します。
 
@@ -48,6 +52,7 @@ githubのレポジトリにあるファイルを自分のPCに取り込みます
 <img width=512 alt="clone0" src="images/clone1.png">
 <br/>
 <br/>
+
 指定したパスにファイルが取り込めていたらクローン成功です。自分のPC上でファイルの編集ができるようになります。
 <br/>
 <br/>
@@ -60,11 +65,13 @@ githubのレポジトリにあるファイルを自分のPCに取り込みます
 <img width=512 alt="commit0" src="images/commit0.png">
 <br/>
 <br/>
+
 コミットするにはまずコミットしたいファイルの横にある"+"マークを押してステージします。ステージするとファイルが上のウインドウに移動します。
 
 <img width=512 alt="commit1" src="images/commit1.png">
 <br/>
 <br/>
+
 この状態で左上のコミットをクリックすることで、コメントを入れるウインドウが開きます。コメントには今回の変更の説明を入れて、右下のコミットボタンを押すことでコミットが完了します。
 
 <img width=512 alt="commit2" src="images/commit2.png">
@@ -78,6 +85,7 @@ githubのレポジトリにあるファイルを自分のPCに取り込みます
 <img width=512 alt="push0" src="images/push0.png">
 <br/>
 <br/>
+
 もしプッシュしたときに以下のようなエラーが出る場合は先にプルする必要があるかもしれません。プルについては次の章を参照してください。
 
 <img width=512 alt="push_error" src="images/push_error.png">
