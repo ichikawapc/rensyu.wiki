@@ -118,6 +118,7 @@ Sourcetreeのローカルの画面で「新規...」をクリックし、「URL�
 
 最後に、プッシュできるか確認します。
 この方法は、既に記載があるので、以下をご参照ください。
+
 [gitを操作する　#ファイルの変更をコミットプッシュする](https://github.com/ichikawa-programming-circle/rensyu/wiki/gitを操作する#ファイルの変更をコミットプッシュする)
 
 ## 参考
