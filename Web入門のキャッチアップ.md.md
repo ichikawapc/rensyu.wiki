@@ -3,7 +3,7 @@
 ##　Htmlファイルの作成
 
 githubにログインした状態で、
-https://github.com/ichikawa-programming-circle/rensyu から「Add file」 → 「Create new file」
+https://github.com/ichikawapc/rensyu から「Add file」 → 「Create new file」
 
 <img width="683" alt="スクリーンショット 0005-01-07 19 34 19" src="https://user-images.githubusercontent.com/116368810/211146004-680af6cc-f5b1-48b7-acde-d3c41a7fc72c.png">
 
@@ -27,13 +27,13 @@ https://github.com/ichikawa-programming-circle/rensyu から「Add file」 → �
 
     <p></p>
 
-    <p><a href="https://ichikawa-programming-circle.github.io/website/">市川プログラミングサークル</a>もみてね。</p>
+    <p><a href="https://ichikawapc.github.io/website/">市川プログラミングサークル</a>もみてね。</p>
   </body>
 </html>
 ```
 下の「Commit new file」ボタンを押して完成。
 
-`https://ichikawa-programming-circle.github.io/rensyu/<あなたの名前>/test-site/` というURLからアクセスできるようになります。
+`https://ichikawapc.github.io/rensyu/<あなたの名前>/test-site/` というURLからアクセスできるようになります。
 
 ## imagesフォルダの作成
 
@@ -41,7 +41,7 @@ https://github.com/ichikawa-programming-circle/rensyu から「Add file」 → �
 
 このようにディレクトリを作成する場合はまず `aaa` のようなダミーファイルを作成しなければなりません。
 
-`https://github.com/ichikawa-programming-circle/rensyu/<あなたの名前>/test-site/images/` というディレクトリができますので、そこから「Add file」→「Upload file」します。
+`https://github.com/ichikawapc/rensyu/<あなたの名前>/test-site/images/` というディレクトリができますので、そこから「Add file」→「Upload file」します。
 <img width="391" alt="スクリーンショット 0005-01-07 19 53 35" src="https://user-images.githubusercontent.com/116368810/211146665-bd46bc6a-3881-48ac-bf93-3564a994dd2f.png">
 
 ## スタイルシートの追加
