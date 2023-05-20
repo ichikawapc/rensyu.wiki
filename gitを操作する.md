@@ -45,8 +45,8 @@ githubのレポジトリにあるファイルを自分のPCに取り込みます
 次にSourcetreeを起動してCloneのウインドウを開きます。
 各欄に以下の情報を入力し、クローンボタンを押します。
 
-- 元パス/URL: コピーしたURL (https://github.com/ichikawa-programming-circle/rensyu.git)
-- 保存先のパス: 自分のPC上でファイルを取り込む場所 (C:/Users/ユーザネーム/Documents/github/ichikawa-programming-circle/rensyu など)
+- 元パス/URL: コピーしたURL (https://github.com/ichikawapc/rensyu.git)
+- 保存先のパス: 自分のPC上でファイルを取り込む場所 (C:/Users/ユーザネーム/Documents/github/ichikawapc/rensyu など)
 - 名前: フォルダ名 (rensyu など)
 
 <img width=512 alt="clone0" src="images/clone1.png">
