@@ -35,6 +35,8 @@ https://github.com/ichikawapc/rensyu から「Add file」 → 「Create new file
 
 `https://ichikawapc.github.io/rensyu/<あなたの名前>/test-site/` というURLからアクセスできるようになります。
 
+↑上記のURLをチャットでみんなに報告してあげてください。 [README.md](https://github.com/ichikawapc/rensyu/blob/main/README.md)にも↑リンクを追加しましょう。
+
 ## imagesフォルダの作成
 
 ↑のindex.htmlをつくったのと同様に「Create new file」からファイル名を「<あなたの名前>/test-site/images/aaa」として「Commit new file」します。(すでに <あなたの名前>/test-site/ にいる場合はファイル名を「images/aaa」としてね)
